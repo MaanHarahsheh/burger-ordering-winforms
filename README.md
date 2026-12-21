@@ -2,6 +2,12 @@
 
 An event-driven Windows desktop app turns burger, meal and ingredient choices into dated order rows. The UI is built with C# Windows Forms on .NET Framework 4.7.2.
 
+## Application previews
+
+![Burger ordering menu with a neutral image in the food photo area](docs/previews/menu-form-placeholder.png)
+
+![Empty order grid showing the customer, meal, quantity and price columns](docs/previews/order-grid.png)
+
 ## Features
 
 Choose a burger type and flavor, select a meal or sandwich, check ingredients, and enter quantity and customer details. The form adjusts available choices, can clear the current order and provides an image-save command for the displayed picture.
