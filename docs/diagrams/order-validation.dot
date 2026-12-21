@@ -1,0 +1,8 @@
+digraph UML {
+graph [bgcolor="#fbfcfe",pad=.25,nodesep=.35,ranksep=.56,margin=0,rankdir=TB,fontname="Arial",fontsize=15,labelloc=t, label="From order entry to a priced grid row"];
+node [fontname="Arial",fontsize=12,color="#31526b",fontcolor="#122e44",style=filled,fillcolor="#edf4f8",margin=".17,.10"];
+edge [fontname="Arial",fontsize=10,color="#416079",fontcolor="#243d51",arrowsize=.75];
+
+node [shape=box,style="rounded,filled"];start [shape=circle,label="",fixedsize=true,width=.18,fillcolor="#173a53"];fields [label="Enter customer fields and order selections"];go [label="Invoke order menu action"];valid [shape=diamond,label="Required inputs present,\nphone and quantity parse,\nand quantity ≥ 1?"];err [label="Display validation warning"];price [label="Look up unit price for flavor and meal"];row [label="Multiply by quantity\nappend dated row to grid"];msg [label="Display confirmation"];stop [shape=doublecircle,label="",fixedsize=true,width=.25,fillcolor="#173a53"];start->fields->go->valid;valid->err [label="[no]"];valid->price [label="[yes]"];price->row->msg->stop;err->stop;
+
+}
