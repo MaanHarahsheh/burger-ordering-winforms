@@ -4,9 +4,9 @@ An event-driven Windows desktop app turns burger, meal and ingredient choices in
 
 ## Application previews
 
-![Burger ordering menu with a neutral image in the food photo area](docs/previews/menu-form-placeholder.png)
+![Burger ordering menu with a cheeseburger and fries](docs/previews/menu-form.png)
 
-![Empty order grid showing the customer, meal, quantity and price columns](docs/previews/order-grid.png)
+![Empty order grid showing the customer, meal, quantity and price columns](docs/previews/order-form.png)
 
 ## Features
 
@@ -22,9 +22,9 @@ For a Beef / Grill Harley meal, `Form1` selects a unit price of 6.75 JD. Two mea
 
 ## Build and use
 
-This source edition omits the three instructor-supplied photographs. Building the unchanged project requires locally supplied images named `1.jpg`, `2.jpg` and `3.jpg` at the project root.
+The three photographs are bundled, referenced by the WinForms resource file and copied to the build output. [Photographs and licenses](ASSETS.md)
 
-On Windows, install the Visual Studio .NET desktop workload with the .NET Framework 4.7.2 targeting pack. Open [BurgerShopApp.sln](BurgerShopApp.sln), select BurgerShopApp as the startup project, select Debug, and use Build Solution followed by Ctrl+F5. For the photo controls, set the debugger working directory to `$(ProjectDir)` so `1.jpg`, `2.jpg` and `3.jpg` resolve. Enter fictional customer details, choose an item and inspect the grid.
+On Windows, install the Visual Studio .NET desktop workload with the .NET Framework 4.7.2 targeting pack. Open [BurgerShopApp.sln](BurgerShopApp.sln), select BurgerShopApp as the startup project, select Debug, and use Build Solution followed by Ctrl+F5. For direct execution, launch the executable with its output directory as the working directory. Enter fictional customer details, choose an item and inspect the grid.
 
 ## Implementation
 
@@ -32,7 +32,7 @@ The [event handlers and pricing rules](Form1.cs) and [generated form layout](For
 
 ## Verification and limitations
 
-Both variants previously built and opened. In the primary form, blank, nonnumeric, negative and zero quantities were rejected. One meal recorded 6.75 JD and two recorded 13.5 JD. Navigation, clearing the inputs and saving and reopening the displayed picture passed. The archived variant retains its earlier behavior. The course instructor supplied the three food photographs as materials for this university programming assignment.
+Both variants previously built and opened. In the primary form, blank, nonnumeric, negative and zero quantities were rejected. One meal recorded 6.75 JD and two recorded 13.5 JD. Navigation, clearing the inputs and saving and reopening the displayed picture passed. The archived variant retains its earlier behavior. The publication copy uses independently licensed photographs in the original image slots.
 
 ## Author
 
