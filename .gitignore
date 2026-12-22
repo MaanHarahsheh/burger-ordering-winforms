@@ -2,3 +2,7 @@
 bin/
 obj/
 *.user
+
+# Earlier previews kept locally
+/docs/previews/menu-form-placeholder.png
+/docs/previews/order-grid.png
